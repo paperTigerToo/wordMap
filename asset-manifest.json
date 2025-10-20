@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/wordMap/static/css/main.1dfa595e.css",
+    "main.js": "/wordMap/static/js/main.f8eaf62c.js",
+    "static/js/453.43f01f71.chunk.js": "/wordMap/static/js/453.43f01f71.chunk.js",
+    "index.html": "/wordMap/index.html",
+    "main.1dfa595e.css.map": "/wordMap/static/css/main.1dfa595e.css.map",
+    "main.f8eaf62c.js.map": "/wordMap/static/js/main.f8eaf62c.js.map",
+    "453.43f01f71.chunk.js.map": "/wordMap/static/js/453.43f01f71.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1dfa595e.css",
+    "static/js/main.f8eaf62c.js"
+  ]
+}
